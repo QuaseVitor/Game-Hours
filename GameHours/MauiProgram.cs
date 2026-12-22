@@ -5,10 +5,7 @@ namespace GameHours
     public static class MauiProgram
     {
         public static MauiApp CreateMauiApp()
-<<<<<<< HEAD
 
-=======
->>>>>>> 7f633e21e808b10e0c6daa260cc4a62616fa81b2
         {
             var builder = MauiApp.CreateBuilder();
             builder
