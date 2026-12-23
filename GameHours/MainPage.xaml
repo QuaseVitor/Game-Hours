@@ -4,58 +4,190 @@
              x:Class="GameHours.MainPage">
 
     <ScrollView>
-
         <Grid
-            ColumnDefinitions="*,2*,*"
-            RowDefinitions="2*,*,6*"
-            Margin="0"
-            Padding="0"
+            ColumnDefinitions="1*,20*"
+            Margin="0,1,10,1"
+            BackgroundColor="#2F2F30"
             >
 
-            <Grid 
-                Padding="0"
-                Grid.Column="1"
-                Grid.Row="1"
-                ColumnDefinitions="8.5*,0.2*,1.5*"
+            <Grid   
+                    Grid.Column="1"
+                    RowDefinitions="1*,9*,0.5*"
+                    Margin="4,0,5,0"
+                    Padding="0"
+            
+                    >
+                <Grid
+                        Grid.Column="1"
+                        Grid.Row="0"
                 
-
+                        ColumnDefinitions="1.5*,0,0.25*,*"
+                        Padding="0"
                 
-                  >
-                <Entry
-                        Grid.Column="0"
-                        Placeholder="Insira o jogo"
-                        HorizontalOptions="Fill"
-                        VerticalOptions="Fill" 
+                
+                        >
+
+                    <Entry
+                        
+                                FontSize="20"
+                                Grid.Column="0"
+                                Placeholder="Insira o jogo"
+                                HorizontalOptions="Fill"
+                                HeightRequest="5" 
+                    
+                                VerticalOptions="Center"
 
 
-                />
+                        />
+
+                    <Button
+                                Grid.Column="2"
+                                BackgroundColor="#A60321"
+                    
+                                x:Name="CounterBtn"
+                                Text="OK" 
+                                SemanticProperties.Hint="Counts the number of times you click"
+                        
+                                HeightRequest="5"
+                                WidthRequest="70"
+                        
+                                HorizontalOptions="Fill"
+                                VerticalOptions="Center" 
+                                />
+
+                    <Label
+                                Text="Game Hours"
+                                FontSize="35"
+                                FontAttributes="Bold"
+                                Style="{StaticResource Headline}"
+                                SemanticProperties.HeadingLevel="Level1" 
+                      
+                                HorizontalOptions="End"
+                                VerticalOptions="Center"
+                    
+                                Grid.Column="3"
+                                />
+                </Grid>
+
+
+
+                <BoxView
+                        Grid.Column="1"
+                        Grid.Row="1"
+                        Margin="0,5,0,0"
+                        BackgroundColor="#3C3C3D"
+                        >
+                </BoxView>
+
+                <Label
+                        Grid.Column="1"
+                        Text="Local dos game"
+                        FontSize="50"
+                        TextColor="#A60321"
+                        FontAttributes="Bold"
+                        Style="{StaticResource Headline}"
+                        SemanticProperties.HeadingLevel="Level1" 
+                      
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center"
+                        Grid.Row="1"
+                        />
+
+
+
+
+
+
+            </Grid>
+            <Grid
+                Grid.Column="0"
+                RowDefinitions="4*,4*,0.9*"
+                Margin="0,0,0,-15"
+                Padding="7"
+                    BackgroundColor="#323233"
+                >
+
 
                 <Button
-                        Grid.Column="2"
-                        x:Name="CounterBtn"
-                        Text="OK" 
-                        SemanticProperties.Hint="Counts the number of times you click"
-                        Clicked=""
-
-                    
-                        HorizontalOptions="FillAndExpand"
-                        VerticalOptions="Fill" 
-                        />
-            </Grid>
-            <Label
-                    Text="Game Hours"
-                    FontSize="60"
-                    FontAttributes="Bold"
-                    Style="{StaticResource Headline}"
-                    SemanticProperties.HeadingLevel="Level1" 
-                    VerticalOptions="Center"
-                    HorizontalOptions="Center"
-                    Grid.Row="0"
-                    Grid.Column="1"
-                    />
-
+                        Grid.Row="2"
+                        BackgroundColor="#A66814"
+                        HorizontalOptions="Center"   
+                        VerticalOptions="Start"
+                        Padding="10"
+                        HeightRequest="50"
+                        WidthRequest="50"
+                        >
+                </Button>
                 
+                <Grid
+                    Grid.Row="0"
+                    RowDefinitions="*,*,*,*"
+                    RowSpacing="-40"
+                    Margin="0,1.5,0,0"
                     
+                    >
+                    
+                    <Button
+                        Text="1"
+                        Grid.Row="0"
+                        
+                        
+                        
+                        BackgroundColor="#A60321"
+                        HorizontalOptions="Center"   
+                        VerticalOptions="Start"
+                        Padding="10"
+                        HeightRequest="50"
+                        WidthRequest="50"
+                    
+                        >
+                    </Button>
+
+                    <Button
+                        Text="2"
+                        Grid.Row="1"
+                        BackgroundColor="#A60321"
+                        HorizontalOptions="Center"   
+                        VerticalOptions="Start"
+                        Padding="10"
+                        HeightRequest="50"
+                        WidthRequest="50"
+    
+                        >
+                    </Button>
+                    <Button
+                        Text="3"
+
+                        Grid.Row="2"
+                        BackgroundColor="#A60321"
+                        HorizontalOptions="Center"   
+                        VerticalOptions="Start"
+                        Padding="10"
+                        HeightRequest="50"
+                        WidthRequest="50"
+    
+                        >
+                    </Button>
+                    <Button
+                        Text="4"
+                        
+                        
+                        Grid.Row="3"
+                        BackgroundColor="#A60321"
+                        HorizontalOptions="Center"   
+                        VerticalOptions="Start"
+                        Padding="10"
+                        HeightRequest="50"
+                        WidthRequest="50"
+    
+                        >
+                    </Button>
+
+
+
+                </Grid>
+            </Grid>
+    
         </Grid>
     </ScrollView>
 

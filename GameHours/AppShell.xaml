@@ -7,7 +7,7 @@
     Title="Game Hours">
 
     <ShellContent
-        Title="vitin"
+        Title=""
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
